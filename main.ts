@@ -74,5 +74,5 @@ if (process.exitCode !== 1) {
   if (typeof dossier !== 'object' || dossier === null) {
     throw new Error('main.ts: dossier.json does not read back as a JSON object');
   }
-  console.log(`main.ts: wrote game/, screenshots/ and dossier.json (${dossierText.length} bytes) to ${out}`);
+  console.log(`main.ts: wrote game/, screenshots/ and dossier.json (${Buffer.byteLength(dossierText, 'utf8')} bytes) to ${out}`);
 }
